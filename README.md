@@ -5,11 +5,12 @@
 
 ## About This Repository
 
-This repository holds my portfolio artifact for CS 250. The course followed a simulated Scrum team at ChadaTech building a travel app for a client called SNHU Travel. Over five Sprints I worked as Scrum Master, Product Owner, tester, and developer, and the project changed direction partway through when the client decided to focus on detox and wellness vacations.
+This repository holds my portfolio artifacts for CS 250. The course followed a simulated Scrum team at ChadaTech building a travel app for a client called SNHU Travel. Over five Sprints I worked as Scrum Master, Product Owner, tester, and developer, and the project changed direction partway through when the client decided to focus on detox and wellness vacations.
 
-## Artifact
+## Artifacts
 
-- **Sprint Review and Retrospective** (`CS250_Sprint_Review_and_Retrospective.docx`): my final project reflection. It covers how each Scrum role contributed to the project, how user stories moved through the SDLC, how the team handled the wellness pivot, how we communicated, which organizational tools we used, and my overall evaluation of Scrum for this project.
+- **Sprint Review and Retrospective** (`CS250 Sprint Review and Retrospective Dustin Molitor.docx`): my final project reflection. It covers how each Scrum role contributed to the project, how user stories moved through the SDLC, how the team handled the wellness pivot, how we communicated, which organizational tools we used, and my overall evaluation of Scrum for this project.
+- **Agile Presentation** (`CS250 Agile Presentation Dustin Molitor.pptx`): a presentation for ChadaTech leadership on the Agile roles, how the SDLC phases work in Scrum, how Agile compares with waterfall, and how to choose between them.
 
 ## Reflection
 
